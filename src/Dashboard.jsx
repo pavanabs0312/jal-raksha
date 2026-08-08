@@ -12,7 +12,7 @@ function Dashboard() {
     setError("");
 
     try {
-      const response = await fetch("http://localhost:5000/api/reports");
+      const response = await fetch("https://jal-raksha.onrender.com/api/reports");
 
       if (!response.ok) {
         throw new Error("Failed to load reports");
